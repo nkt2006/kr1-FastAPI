@@ -1,0 +1,82 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+myenv/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.python-version
+*.pyc
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Логи
+*.log
+uvicorn.log
+access.log
+error.log
+
+# Тесты
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Базы данных
+*.db
+*.sqlite
+*.sqlite3
+
+# Конфигурации
+.env
+*.conf
+config.local.yaml
+
+# Временные файлы
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+.DS_Store
+
+
+# Проект
+__pycache__/
+*.py[cod]
+*.log
+instance/
+.webassets-cache
+
+# Тестирование
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Вендоры
+vendor/
+node_modules/
+
+# Файлы с секретами
+*.key
+*.pem
+*.crt
+secrets/
